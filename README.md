@@ -3,7 +3,7 @@
 A compact, high-power NFC reader module built around the STMicroelectronics ST25R300 series. Packed into a 40x40mm board, it drives an onboard 4-turn center-tapped PCB antenna at up to 2.2 W, giving 4+ cm read range across a wide variety of tag form factors — including hard-to-read rings.
 
 
-![ST25R300 reader R1 board photo](images/ST25R300-reader-R1.jpeg)
+![ST25R300 reader r2 board render](images/ST25R300-reader-r2-render.png)
 
 ## Features
 
@@ -53,7 +53,7 @@ Connector: Molex PicoBlade 53261-0971, 1x9, 1.25mm pitch (`Conn_01x09`)
 | 2 | MOSI | Input | SPI master out / slave in |
 | 3 | SCLK | Input | SPI clock |
 | 4 | MISO | Output | SPI master in / slave out |
-| 5 | RST | Input | Reset (optional — pulled down on-board; drive high to release reset) |
+| 5 | RST | Input | Reset, active high (optional — pulled down on-board) |
 | 6 | IRQ | Output | Interrupt output |
 | 7 | VTX | Power | Antenna/RF supply (5 V) |
 | 8 | VIO | Power | IO supply (host-provided, 1.65–5.5 V) |
@@ -79,8 +79,11 @@ Any metal near the antenna will detune the frequency and reduce read range/perfo
 
 ## How to Use
 
-Firmware and host driver code are not provided with this board. To get started integrating the ST25R300, refer to the following repositories:
+This board is supplied as hardware only — no firmware or host driver is included. Connect it to a microcontroller or single-board computer via the SPI interface and implement (or port) a driver for the ST25R300.
 
+Useful starting points:
+
+- ST’s [ST25R300 product page](https://www.st.com/en/nfc/st25r300.html) — datasheet, application notes, and evaluation firmware
 - [JohnMcLear/esphome_st25r](https://github.com/JohnMcLear/esphome_st25r) — ESPHome component for the ST25R300 NFC reader
 
 

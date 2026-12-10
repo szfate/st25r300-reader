@@ -1,3 +1,5 @@
 ST25R300-reader-backups/
-.history/
+.history/*
 .DS_Store
+gerbers/
+fp-info-cache

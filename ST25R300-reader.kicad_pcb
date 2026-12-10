@@ -10357,7 +10357,7 @@
 			(uuid "2edeaad3-696a-4d0d-8b4f-bc7a601460ec")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/UFQFPN-32-1EP_5x5mm_P0.5mm_EP3.5x3.5mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13759,7 +13759,7 @@
 		(uuid "268470e5-f7cf-4599-91a2-590965c62bab")
 	)
 	(via
-		(at 27.5 -11.5)
+		(at 27.75 -11.5)
 		(size 0.75)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
@@ -14065,7 +14065,7 @@
 		(uuid "61af96a6-fbd1-4279-a66e-3a2d1694f2c2")
 	)
 	(via
-		(at 27.5 -28.5)
+		(at 27.75 -28.5)
 		(size 0.75)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
