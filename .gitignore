@@ -3,3 +3,6 @@ ST25R300-reader-backups/
 .DS_Store
 gerbers/
 fp-info-cache
+
+# datasheet build working files
+.datasheet/

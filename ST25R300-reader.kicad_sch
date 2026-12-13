@@ -2566,12 +2566,6 @@
 		(uuid "2e8d313e-0cc9-4797-8e9d-4a7a02cc934f")
 	)
 	(junction
-		(at 170.18 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "335522fe-f507-43bc-be00-fc07356b17a4")
-	)
-	(junction
 		(at 224.79 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2776,12 +2770,6 @@
 		(uuid "d6a9f35a-b216-4b38-8936-695e572f84d7")
 	)
 	(junction
-		(at 162.56 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dad1e0c6-33a7-4b62-b94b-cc09441649b1")
-	)
-	(junction
 		(at 177.8 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2878,16 +2866,6 @@
 			(type default)
 		)
 		(uuid "093c37eb-6422-4368-a6f1-eeb9743c3e59")
-	)
-	(wire
-		(pts
-			(xy 162.56 81.28) (xy 170.18 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0bba15ad-d70e-487a-8129-19e77c8fe12e")
 	)
 	(wire
 		(pts
@@ -3361,16 +3339,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 81.28) (xy 170.18 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e15d813-d5fa-4d23-950e-6d1848decb8b")
-	)
-	(wire
-		(pts
 			(xy 189.23 97.79) (xy 189.23 88.9)
 		)
 		(stroke
@@ -3401,7 +3369,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 88.9) (xy 170.18 88.9)
+			(xy 162.56 88.9) (xy 168.91 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3978,16 +3946,6 @@
 			(type default)
 		)
 		(uuid "cc437aa5-c4c1-4459-a20e-0847c4ba4603")
-	)
-	(wire
-		(pts
-			(xy 170.18 88.9) (xy 170.18 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc7a1ac4-4755-4b08-be70-7f387e64d278")
 	)
 	(wire
 		(pts
@@ -4779,7 +4737,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2u"
+		(property "Value" "47nF"
 			(at 164.465 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4823,7 +4781,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL03A225MP3CRNC"
+		(property "Part Number" "GRM033R61C473KE84D"
 			(at 162.56 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -5110,7 +5068,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 170.18 88.9 90)
+		(at 168.91 88.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5120,7 +5078,7 @@
 		(dnp no)
 		(uuid "10ed9e64-9fde-46ab-8809-da321a32f435")
 		(property "Reference" "#PWR013"
-			(at 176.53 88.9 0)
+			(at 175.26 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5131,7 +5089,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 173.99 88.9 0)
+			(at 172.72 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5141,7 +5099,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 170.18 88.9 0)
+			(at 168.91 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5152,7 +5110,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 88.9 0)
+			(at 168.91 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5163,7 +5121,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 170.18 88.9 0)
+			(at 168.91 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5349,98 +5307,6 @@
 			(project "ST25R300-reader"
 				(path "/55566d40-ba9e-481a-ac52-df770881c1e9"
 					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 170.18 85.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "17d5031d-fa92-4e61-ba78-5983dc621189")
-		(property "Reference" "C13"
-			(at 172.085 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10n"
-			(at 172.085 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 170.18 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.18 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 170.18 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "GRM033R71E103KE14D"
-			(at 170.18 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "81303883-c0f8-4a03-8015-06c64f181bac")
-		)
-		(pin "1"
-			(uuid "5afb3cd1-698f-4c57-ae1f-3983a8453ff6")
-		)
-		(instances
-			(project "ST25R300-reader"
-				(path "/55566d40-ba9e-481a-ac52-df770881c1e9"
-					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -8180,7 +8046,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2u"
+		(property "Value" "1u"
 			(at 125.095 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8191,7 +8057,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 127 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -8224,7 +8090,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL03A225MP3CRNC"
+		(property "Part Number" "CL05A105KA5NQNC"
 			(at 127 109.22 0)
 			(hide yes)
 			(show_name no)
