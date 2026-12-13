@@ -5176,7 +5176,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 180.34 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5209,7 +5209,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL03A225MP3CRNC"
+		(property "Part Number" "CL05A225KA5NUNC"
 			(at 180.34 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -6397,7 +6397,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 127 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6430,7 +6430,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL03A225MP3CRNC"
+		(property "Part Number" "CL05A225KA5NUNC"
 			(at 127 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6566,7 +6566,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 241.3 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -6599,7 +6599,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0603JR-071R6L"
+		(property "Part Number" "ERJ-6DQF1R6V"
 			(at 241.3 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -8149,7 +8149,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 162.56 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -8182,7 +8182,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL03A225MP3CRNC"
+		(property "Part Number" "CL05A225KA5NUNC"
 			(at 162.56 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -8763,7 +8763,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 241.3 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -8796,7 +8796,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RC0603JR-071R6L"
+		(property "Part Number" "ERJ-6DQF1R6V"
 			(at 241.3 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -9170,7 +9170,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 163.83 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -9203,7 +9203,7 @@
 				)
 			)
 		)
-		(property "Part Number" "CL03A225MP3CRNC"
+		(property "Part Number" "CL05A225KA5NUNC"
 			(at 163.83 53.34 0)
 			(hide yes)
 			(show_name no)
